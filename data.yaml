@@ -1,0 +1,31 @@
+# YOLOv8 Dataset Configuration
+# Counter-Drone Detection Dataset
+
+# Path to dataset root (relative to this file)
+path: ./Drone Dataset/drone_dataset_yolo
+
+# Dataset splits
+train: images/train
+val: images/valid
+
+# Number of classes
+nc: 1
+
+# Class names
+names:
+  0: drone
+
+# Notes:
+# - Make sure the dataset structure matches:
+#   Drone Dataset/drone_dataset_yolo/
+#     ├── images/
+#     │   ├── train/
+#     │   └── valid/
+#     └── labels/
+#         ├── train/
+#         └── valid/
+# 
+# - Each image should have a corresponding label file with the same name
+# - Label format: class_id center_x center_y width height (normalized 0-1)
+
+

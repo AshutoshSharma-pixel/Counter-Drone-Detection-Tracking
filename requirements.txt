@@ -1,0 +1,32 @@
+# Counter-Drone Detection and Tracking System
+# Python Dependencies
+
+# Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# YOLOv8 from Ultralytics
+ultralytics>=8.0.0
+
+# Computer Vision
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+
+# Data Processing
+numpy>=1.24.0,<2.1.0  # NumPy 2.0.x works with OpenCV 4.12+, avoid 2.1+ for compatibility
+pandas>=2.0.0
+matplotlib>=3.7.0
+Pillow>=10.0.0
+
+# Tracking (Optional but recommended)
+norfair>=2.3.0
+
+# Utilities
+tqdm>=4.65.0
+PyYAML>=6.0
+
+# Note: For Apple Silicon (M1/M2/M3/M4), PyTorch with MPS support
+# is included in the torch package. Make sure you install the correct
+# version for your system.
+
+
